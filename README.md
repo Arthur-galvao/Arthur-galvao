@@ -1,11 +1,6 @@
-```text
-        .-~~~-.             ___
-    .-~(  (o)  )~-.    .-'   '-.
-   (   '-------'   )  /  o   o  \
-    '-.         .-'   \    ^    /
-       '-------'       '-.   .-'
-                           '--'
-```
+<p align="center">
+  <img src="assets/avatar.png" alt="planeta com anel em fundo estrelado" width="180">
+</p>
 
 # Arthur Galvão
 
